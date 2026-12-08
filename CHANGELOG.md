@@ -17,13 +17,16 @@ and the versioning adheres to [Semantic Versioning](http://semver.org/spec/v2.0.
 - refers to sector (#2326)
 - has numerator, has denominator (#2333)
 - count value (#2336)
+- add axiom "described by" for start time, ending time (#2344)
 
 ### Changed
 - change parent property: has unit numerator, has unit denominator (#2333)
 - change parent class: population count (#2336)
+- replace "has part" axioms for time span, time stamp and time stamp alignment with "described by" axioms for time step (#2344)
+- change axiom "has part" to "has quantity value" for scenario year, scenario horizon (#2344)
 
 ### Removed
-
+- remove axiom "part of" for methodology (#2344)
 
 ## [2.14.0] - 2026-10-07
 
