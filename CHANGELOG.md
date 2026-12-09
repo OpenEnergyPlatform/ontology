@@ -27,7 +27,6 @@ and the versioning adheres to [Semantic Versioning](http://semver.org/spec/v2.0.
 - remove axiom "part of" for methodology (#2344)
 
 ### Removed
-- remove axiom "part of" for methodology (#2344)
 
 ## [2.14.0] - 2026-10-07
 
