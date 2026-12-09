@@ -28,7 +28,6 @@ and the versioning adheres to [Semantic Versioning](http://semver.org/spec/v2.0.
 - change axiom "has part" to "has quantity value" for meteorological year (#2344)
 - remove axioms "has part" start time, "has part" ending time for time series (#2344)
 
-
 ### Removed
 
 ## [2.14.0] - 2026-10-07
