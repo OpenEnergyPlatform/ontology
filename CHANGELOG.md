@@ -24,6 +24,7 @@ and the versioning adheres to [Semantic Versioning](http://semver.org/spec/v2.0.
 - change parent class: population count (#2336)
 - replace "has part" axioms for time span, time stamp and time stamp alignment with "described by" axioms for time step (#2344)
 - change axiom "has part" to "has quantity value" for scenario year, scenario horizon (#2344)
+- remove axiom "part of" for methodology (#2344)
 
 ### Removed
 - remove axiom "part of" for methodology (#2344)
