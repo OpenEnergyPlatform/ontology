@@ -136,3 +136,17 @@ The OEO is organised in a general team and several [subteams](https://github.com
 
 - [@oeo-general-expert-formal-ontology](https://github.com/orgs/OpenEnergyPlatform/teams/oeo-general-expert-formal-ontology)
     - Knowledge related to formal ontology expertise and BFO
+
+## Use cases
+⚠️ This is an open source artifact: this means we are not able to fully track who is using OEO for which application.
+
+👐 But: To be able to document use cases and establish a user community, we invite users to
+- participate in regular user meetings:
+    - presentation of use cases, discussions between developers and users, feedback, question, ...
+    - 2-3x per year
+- join the oeo-info mailing list to stay tuned
+- add your project and/or institution to the [USERS.cff](https://github.com/OpenEnergyPlatform/ontology/blob/dev/USERS.cff) file
+- document your use case in this repository (TBD): 
+
+### User meeting minutes
+- Please find the meeting notes for the oeo-user meetings in the wiki: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-user-meetings
