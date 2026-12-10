@@ -25,6 +25,8 @@ and the versioning adheres to [Semantic Versioning](http://semver.org/spec/v2.0.
 - add function axiom: energy converting component, heat exchanger, heater, energy transformation unit (#2338)
 - remove participates in axiom: energy converting component, power generating unit, solar thermal collector, internal combustion engine, heat generating unit, combustion-based heater, geothermal heat plant (#2338)
 - definition update: energy transformation function (#2338)
+- label update: AC-line, annual emission allocation, annual GDP growth, EU allowance, EU emission sector division, EU legislation sector division, CO2 emission, CO2 emission certificate price, CO2 emission rate, CO2 emission scenario, CO2 emission value, CO2 price, CRF sector division, CRF-based sector division, HVDC-line, LFP battery, NC/BR sector division, NMC battery, OEP study factsheet, OEP user, PERC panel, PMSG wind energy converting unit, PMSG wind power technology, PtL fuel, PV panel, SCIG wind energy converting unit (#2234)
+- alternative term update: AC-line, annual emission allocation, annual GDP growth, EU allowance, EU emission sector division, EU legislation sector division, CO2 emission, CO2 emission certificate price, CO2 emission rate, CO2 emission scenario, CO2 emission value, CO2 price, CRF sector division, CRF-based sector division, HVDC-line, LFP battery, NC/BR sector division, NMC battery, OEP study factsheet, OEP user, PERC panel, PMSG wind energy converting unit, PMSG wind power technology, PtL fuel, PV panel, redox reaction, SCIG wind energy converting unit (#2234)
 
 ### Removed
 
