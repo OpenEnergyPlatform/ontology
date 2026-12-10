@@ -145,7 +145,8 @@ The OEO is organised in a general team and several [subteams](https://github.com
     - presentation of use cases, discussions between developers and users, feedback, question, ...
     - 2-3x per year
 - join the oeo-info mailing list to stay tuned
-- document your use case in this repository (TBD)
+- add your project and/or institution to the [USERS.cff](https://github.com/OpenEnergyPlatform/ontology/blob/dev/USERS.cff) file
+- document your use case in this repository (TBD): 
 
 ### User meeting minutes
 - 2026-12-03 Meeting #5 (add link)
