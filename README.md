@@ -150,4 +150,3 @@ The OEO is organised in a general team and several [subteams](https://github.com
 
 ### User meeting minutes
 - Please find the meeting notes for the oeo-user meetings in the wiki: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-user-meetings
-    - Presentation of TechDB and OEO Link
