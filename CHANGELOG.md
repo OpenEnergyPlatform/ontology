@@ -17,6 +17,7 @@ and the versioning adheres to [Semantic Versioning](http://semver.org/spec/v2.0.
 - refers to sector (#2326)
 - has numerator, has denominator (#2333)
 - count value (#2336)
+- heat exchange function, electricity transformer function (#2338)
 
 ### Changed
 - change parent property: has unit numerator, has unit denominator (#2333)
@@ -27,6 +28,9 @@ and the versioning adheres to [Semantic Versioning](http://semver.org/spec/v2.0.
 - add axiom "described by" for start time, ending time (#2344)
 - change axiom "has part" to "has quantity value" for meteorological year (#2344)
 - remove axioms "has part" start time, "has part" ending time for time series (#2344)
+- add function axiom: energy converting component, heat exchanger, heater, energy transformation unit (#2338)
+- remove participates in axiom: energy converting component, power generating unit, solar thermal collector, internal combustion engine, heat generating unit, combustion-based heater, geothermal heat plant (#2338)
+- definition update: energy transformation function (#2338)
 
 ### Removed
 
