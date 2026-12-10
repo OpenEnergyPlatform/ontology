@@ -149,5 +149,5 @@ The OEO is organised in a general team and several [subteams](https://github.com
 - document your use case in this repository (TBD): 
 
 ### User meeting minutes
-- 2026-12-03 Meeting #5 (add link)
+- Please find the meeting notes for the oeo-user meetings in the wiki: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-user-meetings
     - Presentation of TechDB and OEO Link
