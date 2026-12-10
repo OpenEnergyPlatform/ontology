@@ -22,6 +22,12 @@ and the versioning adheres to [Semantic Versioning](http://semver.org/spec/v2.0.
 ### Changed
 - change parent property: has unit numerator, has unit denominator (#2333)
 - change parent class: population count (#2336)
+- replace "has part" axioms for time span, time stamp and time stamp alignment with "described by" axioms for time step (#2344)
+- change axiom "has part" to "has quantity value" for scenario year, scenario horizon (#2344)
+- remove axiom "part of" for methodology (#2344)
+- add axiom "described by" for start time, ending time (#2344)
+- change axiom "has part" to "has quantity value" for meteorological year (#2344)
+- remove axioms "has part" start time, "has part" ending time for time series (#2344)
 - add function axiom: energy converting component, heat exchanger, heater, energy transformation unit (#2338)
 - remove participates in axiom: energy converting component, power generating unit, solar thermal collector, internal combustion engine, heat generating unit, combustion-based heater, geothermal heat plant (#2338)
 - definition update: energy transformation function (#2338)
@@ -29,7 +35,6 @@ and the versioning adheres to [Semantic Versioning](http://semver.org/spec/v2.0.
 - alternative term update: AC-line, annual emission allocation, annual GDP growth, EU allowance, EU emission sector division, EU legislation sector division, CO2 emission, CO2 emission certificate price, CO2 emission rate, CO2 emission scenario, CO2 emission value, CO2 price, CRF sector division, CRF-based sector division, HVDC-line, LFP battery, NC/BR sector division, NMC battery, OEP study factsheet, OEP user, PERC panel, PMSG wind energy converting unit, PMSG wind power technology, PtL fuel, PV panel, redox reaction, SCIG wind energy converting unit (#2234)
 
 ### Removed
-
 
 ## [2.14.0] - 2026-10-07
 
