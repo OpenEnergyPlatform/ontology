@@ -60,7 +60,7 @@ In the file names, `subject` is replaced with an abbreviation for the subject on
 - Abbreviations for the CURIEs in the mapping set are all listed under `curie_map` in the YAML header file.
 - SSSOM **cannot** model complex mappings where entities are mapped to multiple terms (e.g. "A is a close match to 'B with condition C'").
 - It is allowed to create multiple mappings for a single subject and a single predicate (e.g. "A is a related match to B" and "A is a related match to C").
-- If no suitable entity is found in the object ontology to map to a given subject term, create a mapping with the value `sssom:NoTermFound` as demonstrated here:
+- If no suitable entity is found in the object ontology to map to a given subject term, or in the subject ontology to map to a given object term, create a mapping with the value `sssom:NoTermFound` as demonstrated here:
   
     | subject_id        | subject_label | predicate_id    | object_id         | object_label |
     |-------------------|---------------|-----------------|-------------------|--------------|
