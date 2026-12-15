@@ -1,4 +1,4 @@
-# cim-oeo-alignment
+# CIM-OEO Alignment
 Files for aligning the terms of the Open Energy Ontology (OEO) with the terms of the Common Information Model (CIM). This ontology alignment is created by NFDI4Energy.
 
 ## Terminology Sources
